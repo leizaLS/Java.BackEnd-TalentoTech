@@ -26,6 +26,7 @@ Organizada por  **POO, excepciones personalizadas y servicios** , lista para amp
 
 ## Menú principal
 
+
 ```text
 ================== SISTEMA DE GESTIÓN - TECHLAB ==================
 
@@ -74,6 +75,6 @@ Total: $300.0
 
 ```text
 Pedido ID: 1
- - Café Premium x2 = \$300.0
-Total: \$300.0
+ - Café Premium x2 = $300.0
+Total: $300.0
 ```
